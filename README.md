@@ -36,7 +36,8 @@ venv\Scripts\activate
 pip install -r requirements.txt
 
 # Set your Gemini API key in .env file
-echo GEMINI_API_KEY=AIzaSyCbMV3R3pzfsKEC0YAZNUPzh4OVsZPgsgg > .env
+echo GEMINI_API_KEY= your API key here
 
 # Run the application
+
 streamlit run src/app.py
